@@ -1,28 +1,28 @@
 class Calendarpit < Formula
   desc "Local Google Calendar-compatible API and OAuth server for development"
   homepage "https://iktakahiro.github.io/calendarpit/"
-  version "0.9.5"
+  version "0.9.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.5/calendarpit-0.9.5-darwin-arm64.tar.gz"
-      sha256 "d43283ac836f01b6064ab8656d20370047bb5492a446efe59749eeae41edb0c6"
+      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.6/calendarpit-0.9.6-darwin-arm64.tar.gz"
+      sha256 "c1ebc6aef6e6807f72a6f513257154a75600c077038aa2c0f918bc002cf868bf"
     end
     on_intel do
-      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.5/calendarpit-0.9.5-darwin-x64.tar.gz"
-      sha256 "843ba55e4709cb147d9756f51e36232ad630fc1d05f60fbe3c2a742c07f87df9"
+      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.6/calendarpit-0.9.6-darwin-x64.tar.gz"
+      sha256 "ecbe894105cea2679553542944da78be474791244a55139d6f2902b10c2c29b3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.5/calendarpit-0.9.5-linux-arm64.tar.gz"
-      sha256 "dc7a5ff6c72241a306cde5db1c688c2696e21dcbf0da06d6b5cde439466707cc"
+      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.6/calendarpit-0.9.6-linux-arm64.tar.gz"
+      sha256 "e365a9b0a3c0ef399629200129b9d8279bb412c48c91bcd198c1d0c30d3df202"
     end
     on_intel do
-      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.5/calendarpit-0.9.5-linux-x64.tar.gz"
-      sha256 "78c181c1caf74a62c71d508e0f26c342c048ec1898b8329ec1e2f8ab17c3e2ff"
+      url "https://github.com/iktakahiro/calendarpit/releases/download/v0.9.6/calendarpit-0.9.6-linux-x64.tar.gz"
+      sha256 "36fe6050b237151c5035e6180e604b75e27c48ace3d34806ed88d8452db6b1a2"
     end
   end
 
